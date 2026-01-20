@@ -1,0 +1,26 @@
+{
+  "name": "whatsapp-bulk-messenger",
+  "version": "1.0.0",
+  "description": "WhatsApp Bulk Messenger using Baileys API - Send unlimited messages",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bulk",
+    "messenger",
+    "api",
+    "automation",
+    "baileys"
+  ],
+  "author": "Mudassir Developer",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "pino": "^10.2.1",
+    "qrcode-terminal": "^0.12.0",
+    "readline": "^1.3.0"
+  }
+}
